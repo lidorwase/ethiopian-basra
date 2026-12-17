@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="142" viewBox="0 0 340 142">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe9a6"/><stop offset=".35" stop-color="#d9a940"/><stop offset=".6" stop-color="#9a7020"/><stop offset=".8" stop-color="#e9c565"/><stop offset="1" stop-color="#a87b22"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4c1c"/><stop offset=".5" stop-color="#5c2e0f"/><stop offset="1" stop-color="#3a1a07"/></linearGradient>
+<radialGradient id="clay" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#6e3416"/><stop offset=".55" stop-color="#2f1408"/><stop offset="1" stop-color="#160803"/></radialGradient>
+<linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e6"/><stop offset="1" stop-color="#e3cfa4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffb347" stop-opacity=".75"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- rekebot: the low wooden coffee table -->
+<rect x="40" y="124" width="8" height="12" rx="1" fill="url(#wood)" stroke="url(#g)" stroke-width=".8"/>
+<rect x="292" y="124" width="8" height="12" rx="1" fill="url(#wood)" stroke="url(#g)" stroke-width=".8"/>
+<rect x="34" y="112" width="272" height="13" rx="2" fill="#2e1406" stroke="url(#g)" stroke-width=".9"/>
+<path d="M52 116.6L54.4 119L52 121.4L49.6 119Z M68 116.6L70.4 119L68 121.4L65.6 119Z M84 116.6L86.4 119L84 121.4L81.6 119Z M100 116.6L102.4 119L100 121.4L97.6 119Z M116 116.6L118.4 119L116 121.4L113.6 119Z M132 116.6L134.4 119L132 121.4L129.6 119Z M148 116.6L150.4 119L148 121.4L145.6 119Z M196 116.6L198.4 119L196 121.4L193.6 119Z M212 116.6L214.4 119L212 121.4L209.6 119Z M228 116.6L230.4 119L228 121.4L225.6 119Z M244 116.6L246.4 119L244 121.4L241.6 119Z M260 116.6L262.4 119L260 121.4L257.6 119Z M276 116.6L278.4 119L276 121.4L273.6 119Z M292 116.6L294.4 119L292 121.4L289.6 119Z" fill="url(#g)" opacity=".85"/>
+<circle cx="170" cy="118.5" r="6" fill="#1f0d06" stroke="url(#g)" stroke-width=".8"/>
+<path d="M170.00 113.90 L173.98 120.80 L166.02 120.80Z M170.00 123.10 L166.02 116.20 L173.98 116.20Z" fill="none" stroke="url(#g)" stroke-width=".9" stroke-linejoin="round"/>
+<rect x="22" y="103" width="296" height="10" rx="3" fill="url(#wood)" stroke="url(#g)" stroke-width="1.1"/>
+<path d="M30 105.5H310" stroke="#fbe9a6" stroke-width=".6" opacity=".35"/>
+<!-- mesob: woven basket with a domed lid -->
+<path d="M29 102.5 L33 86 H57 L61 102.5 Z" fill="#7a4a1a" stroke="url(#g)" stroke-width="1"/>
+<path d="M31 97H59 M32 92H58" stroke="#b3141c" stroke-width="1.6"/><path d="M31.6 94.5H58.4" stroke="#0d7a47" stroke-width="1"/>
+<path d="M33 86 Q45 61 57 86 Z" fill="#8a5a22" stroke="url(#g)" stroke-width="1"/>
+<path d="M33 84 L36 78 L39 84Z M39 84 L42 78 L45 84Z M45 84 L48 78 L51 84Z M51 84 L54 78 L57 84Z" fill="#b3141c" opacity=".9"/>
+<path d="M37 74 Q45 70 53 74" fill="none" stroke="#0d7a47" stroke-width="1.4"/>
+<path d="M45 66 V60" stroke="url(#g)" stroke-width="1.4"/><path d="M45 55L48 58L45 61L42 58Z" fill="url(#g)"/>
+<!-- jebena on its straw ring -->
+<ellipse cx="92" cy="102.5" rx="19" ry="3" fill="#7a5a22" stroke="url(#g)" stroke-width=".9"/>
+<path d="M98 38 C122 35 127 62 114 72" fill="none" stroke="#2a1206" stroke-width="5" stroke-linecap="round"/>
+<path d="M98 38 C122 35 127 62 114 72" fill="none" stroke="url(#g)" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M111 73 L131 55.5 Q134 54 135 57 L118 81 Z" fill="url(#clay)" stroke="url(#g)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M85 61 C86 49 87.5 40 86 29 L98 29 C96.5 40 98 49 99 61 Z" fill="url(#clay)" stroke="url(#g)" stroke-width="1.2"/>
+<circle cx="92" cy="80" r="23" fill="url(#clay)" stroke="url(#g)" stroke-width="1.5"/>
+<path d="M70.5 84 Q92 92 113.5 84" fill="none" stroke="url(#g)" stroke-width=".9"/>
+<path d="M71 76 Q92 84 113 76" fill="none" stroke="url(#g)" stroke-width=".6" opacity=".7"/>
+<path d="M80 82.6L82 84.6L80 86.6L78 84.6Z M92 84.1L94.4 86.5L92 88.9L89.6 86.5Z M104 82.6L106 84.6L104 86.6L102 84.6Z" fill="url(#g)"/>
+<path d="M80 70 Q84 62 92 60" fill="none" stroke="#fff3dc" stroke-width="1.6" stroke-linecap="round" opacity=".18"/>
+<ellipse cx="92" cy="28.5" rx="8" ry="2.4" fill="#2a1206" stroke="url(#g)" stroke-width="1.1"/>
+<path d="M87.5 27 L92 13 L96.5 27 Z" fill="#b8873a" stroke="url(#g)" stroke-width=".8"/>
+<path d="M89 23H95M90 19H94" stroke="#5a3a12" stroke-width=".7"/>
+<!-- sini cups -->
+<ellipse cx="146" cy="102" rx="10.5" ry="2.2" fill="#2a1206" stroke="url(#g)" stroke-width=".9"/>
+<path d="M138 89 L154 89 L151.5 100.5 Q146 102 140.5 100.5 Z" fill="url(#ivory)" stroke="url(#g)" stroke-width="1"/>
+<path d="M138.6 92.2 L153.4 92.2" stroke="#b3141c" stroke-width="1.4"/><path d="M138.8 93.6 L153.2 93.6" stroke="#0d7a47" stroke-width=".8"/>
+<path d="M144 86 q-2 -4 0 -7 q2 -3 0 -6" fill="none" stroke="#fff3dc" stroke-width=".8" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;.35;0" dur="3.2s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -4" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></path><ellipse cx="168" cy="102" rx="10.5" ry="2.2" fill="#2a1206" stroke="url(#g)" stroke-width=".9"/>
+<path d="M160 89 L176 89 L173.5 100.5 Q168 102 162.5 100.5 Z" fill="url(#ivory)" stroke="url(#g)" stroke-width="1"/>
+<path d="M160.6 92.2 L175.4 92.2" stroke="#b3141c" stroke-width="1.4"/><path d="M160.8 93.6 L175.2 93.6" stroke="#0d7a47" stroke-width=".8"/>
+<path d="M166 86 q-2 -4 0 -7 q2 -3 0 -6" fill="none" stroke="#fff3dc" stroke-width=".8" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;.35;0" dur="3.8s" begin="0.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -4" dur="3.8s" begin="0.9s" repeatCount="indefinite"/></path><ellipse cx="190" cy="102" rx="10.5" ry="2.2" fill="#2a1206" stroke="url(#g)" stroke-width=".9"/>
+<path d="M182 89 L198 89 L195.5 100.5 Q190 102 184.5 100.5 Z" fill="url(#ivory)" stroke="url(#g)" stroke-width="1"/>
+<path d="M182.6 92.2 L197.4 92.2" stroke="#b3141c" stroke-width="1.4"/><path d="M182.8 93.6 L197.2 93.6" stroke="#0d7a47" stroke-width=".8"/>
+<path d="M188 86 q-2 -4 0 -7 q2 -3 0 -6" fill="none" stroke="#fff3dc" stroke-width=".8" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;.35;0" dur="4.4s" begin="1.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -4" dur="4.4s" begin="1.8s" repeatCount="indefinite"/></path><ellipse cx="212" cy="102" rx="10.5" ry="2.2" fill="#2a1206" stroke="url(#g)" stroke-width=".9"/>
+<path d="M204 89 L220 89 L217.5 100.5 Q212 102 206.5 100.5 Z" fill="url(#ivory)" stroke="url(#g)" stroke-width="1"/>
+<path d="M204.6 92.2 L219.4 92.2" stroke="#b3141c" stroke-width="1.4"/><path d="M204.8 93.6 L219.2 93.6" stroke="#0d7a47" stroke-width=".8"/>
+<path d="M210 86 q-2 -4 0 -7 q2 -3 0 -6" fill="none" stroke="#fff3dc" stroke-width=".8" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;.35;0" dur="5.0s" begin="2.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -4" dur="5.0s" begin="2.7s" repeatCount="indefinite"/></path>
+<!-- incense burner (girgira) with glowing embers -->
+<circle cx="262" cy="83" r="14" fill="url(#glow)"><animate attributeName="r" values="12;16;13;15;12" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M257 95 L252 103 H272 L267 95 Z" fill="url(#clay)" stroke="url(#g)" stroke-width="1"/>
+<path d="M247 84 Q262 101 277 84 Z" fill="url(#clay)" stroke="url(#g)" stroke-width="1.2"/>
+<ellipse cx="262" cy="84" rx="15" ry="3" fill="#1a0803" stroke="url(#g)" stroke-width="1"/>
+<circle cx="257" cy="83.6" r="1.8" fill="#ff8a2a"><animate attributeName="opacity" values=".55;1;.7;.95;.55" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="263" cy="83" r="2.2" fill="#ffb347"><animate attributeName="opacity" values="1;.6;.95;.7;1" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="268" cy="83.8" r="1.5" fill="#ff7a1a"><animate attributeName="opacity" values=".7;1;.5;1;.7" dur="1.9s" repeatCount="indefinite"/></circle>
+<path d="M262 88.2L263.8 90L262 91.8L260.2 90Z" fill="url(#g)"/>
+</svg>

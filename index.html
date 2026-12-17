@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#160805" />
+    <meta name="description" content="משחק הבסרה האתיופי — גרסה ניסיונית" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Basra" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ethiopian Basra" />
+    <meta property="og:title" content="Ethiopian Basra – משחק הבסרה האתיופי" />
+    <meta property="og:description" content="שחקו בסרה אונליין עם חברים, או נגד המחשב" />
+    <meta property="og:url" content="https://lidorwase.github.io/ethiopian-basra/" />
+    <meta property="og:image" content="https://lidorwase.github.io/ethiopian-basra/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="he_IL" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>Ethiopian Basra</title>
+    <link rel="preload" as="image" href="logo-card.webp" />
+    <link rel="preload" as="image" href="logo-text.webp" />
+    <link rel="preload" as="image" href="logo-text-gold.webp" />
+    <style>#intro{z-index:9999;background:radial-gradient(circle at 50% 46%,#fbf0e0 0,#f4e2cd 45%,#e8cfae 100%);justify-content:center;align-items:center;animation:.5s ease-in 2.55s forwards intro-out;display:flex;position:fixed;inset:0;overflow:hidden}#intro.skip{animation:.3s ease-in forwards intro-out}@keyframes intro-out{to{opacity:0;visibility:hidden;transform:scale(1.06)}}#intro .logo{aspect-ratio:1254/700;width:min(86vw,440px);position:relative}#intro .logo>*{position:absolute}#intro .glow{opacity:0;background:radial-gradient(closest-side,#ffc86ebf,#f0a04600 100%);border-radius:50%;width:38%;height:100%;animation:1.4s ease-out .7s forwards intro-glow;top:0;left:31%}@keyframes intro-glow{0%{opacity:0;transform:scale(.4)}30%{opacity:1}to{opacity:.35;transform:scale(1.9)}}#intro .card{perspective:800px;filter:drop-shadow(0 10px 14px #3a1f0e59);width:38.04%;height:98.43%;animation:.8s cubic-bezier(.25,1.3,.45,1) .1s both intro-card;top:.29%;left:30.94%}#intro .card img{width:100%;height:100%;display:block}@keyframes intro-card{0%{opacity:0;transform:translateY(-75vh)rotate(-28deg)scale(1.5)}15%{opacity:1}70%{transform:translateY(2%)rotate(2deg)scale(.98)}to{opacity:1;transform:none}}#intro .word{width:77.67%;height:35.71%;position:absolute;top:31.14%;left:11.24%}#intro .word img{clip-path:inset(0 50%);opacity:0;width:100%;height:100%;animation:.75s cubic-bezier(.2,.8,.2,1) .8s forwards intro-word;display:block}#intro .word{filter:drop-shadow(0 6px 10px #3a1f0e38)}@keyframes intro-word{0%{clip-path:inset(0 50%);opacity:0;transform:scaleX(.7)}25%{opacity:1}to{clip-path:inset(0);opacity:1;transform:none}}#intro .word img.shine{clip-path:none;opacity:1;filter:drop-shadow(0 0 6px #ffc85ab3);animation:.9s ease-in-out 1.6s both intro-shine;position:absolute;inset:0;-webkit-mask-image:linear-gradient(105deg,#0000 43%,#000 49% 51%,#0000 57%);mask-image:linear-gradient(105deg,#0000 43%,#000 49% 51%,#0000 57%);-webkit-mask-size:300% 100%;mask-size:300% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}@keyframes intro-shine{0%{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}#intro .dust{opacity:0;background:#f0a64a;border-radius:50%;width:6px;height:6px;animation:.9s cubic-bezier(.15,.8,.3,1) .78s forwards intro-dust;top:50%;left:50%}@keyframes intro-dust{0%{opacity:1;transform:rotate(var(--a)) translateY(0)}to{opacity:0;transform:rotate(var(--a)) translateY(calc(-1 * var(--d)))}}@media (prefers-reduced-motion:reduce){#intro,#intro *{animation-duration:10ms!important;animation-delay:0s!important}#intro{animation:.3s ease-in .9s forwards intro-out!important}}</style>
+    <script type="module" crossorigin src="/ethiopian-basra/assets/index-CMnde4ch.js"></script>
+    <link rel="stylesheet" crossorigin href="/ethiopian-basra/assets/index-C1ltQbtT.css">
+  </head>
+  <body>
+    <div id="intro" aria-hidden="true">
+      <div class="logo">
+        <div class="glow"></div>
+        <div class="card"><img src="logo-card.webp" alt="" /></div>
+        <div class="word"><img src="logo-text.webp" alt="" /><img class="shine" src="logo-text-gold.webp" alt="" /></div>
+      </div>
+    </div>
+    <script>
+      // The opening animation plays once per visit; a tap skips it. Dev test routes (?play=…) skip it.
+      (function () {
+        var el = document.getElementById('intro');
+        var seen = false;
+        try { seen = sessionStorage.getItem('basra.intro') === '1'; sessionStorage.setItem('basra.intro', '1'); } catch (e) {}
+        if (seen || /[?&](play|nointro)/.test(location.search)) { el.remove(); return; }
+        var logo = el.querySelector('.logo');
+        for (var i = 0; i < 16; i++) {
+          var d = document.createElement('i');
+          d.className = 'dust';
+          d.style.setProperty('--a', i * 22.5 + (i % 3) * 7 + 'deg');
+          d.style.setProperty('--d', 70 + ((i * 37) % 70) + 'px');
+          logo.appendChild(d);
+        }
+        var done = function () { if (el.isConnected) el.remove(); };
+        el.addEventListener('animationend', function (e) { if (e.target === el) done(); });
+        el.addEventListener('pointerdown', function () { el.classList.add('skip'); });
+        setTimeout(done, 3600);
+      })();
+    </script>
+    <div id="root"></div>
+  </body>
+</html>
